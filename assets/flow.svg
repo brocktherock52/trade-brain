@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="518" viewBox="0 0 720 518">
+<rect x="80" y="20" width="560" height="62" rx="12" fill="#0A1628" stroke="#16263F" stroke-width="2"/>
+<text x="360.0" y="59" font-family="'DM Sans','Segoe UI',system-ui,sans-serif" font-size="19" font-weight="600" fill="#F5EFE1" text-anchor="middle">Broker fills import</text>
+<line x1="360" y1="88" x2="360" y2="116" stroke="#FF8C42" stroke-width="2.5"/>
+<path d="M 352 114 L 360 123 L 368 114 Z" fill="#FF8C42"/>
+<rect x="80" y="124" width="560" height="62" rx="12" fill="#0A1628" stroke="#16263F" stroke-width="2"/>
+<text x="360.0" y="163" font-family="'DM Sans','Segoe UI',system-ui,sans-serif" font-size="19" font-weight="600" fill="#F5EFE1" text-anchor="middle">Normalize + tag every trade</text>
+<line x1="360" y1="192" x2="360" y2="220" stroke="#FF8C42" stroke-width="2.5"/>
+<path d="M 352 218 L 360 227 L 368 218 Z" fill="#FF8C42"/>
+<rect x="80" y="228" width="560" height="62" rx="12" fill="#0A1628" stroke="#16263F" stroke-width="2"/>
+<text x="360.0" y="267" font-family="'DM Sans','Segoe UI',system-ui,sans-serif" font-size="19" font-weight="600" fill="#F5EFE1" text-anchor="middle">Leak analysis: size, timing, tilt</text>
+<line x1="360" y1="296" x2="360" y2="324" stroke="#FF8C42" stroke-width="2.5"/>
+<path d="M 352 322 L 360 331 L 368 322 Z" fill="#FF8C42"/>
+<rect x="80" y="332" width="560" height="62" rx="12" fill="#0A1628" stroke="#16263F" stroke-width="2"/>
+<text x="360.0" y="371" font-family="'DM Sans','Segoe UI',system-ui,sans-serif" font-size="19" font-weight="600" fill="#F5EFE1" text-anchor="middle">Rules engine: caps + cooldowns</text>
+<line x1="360" y1="400" x2="360" y2="428" stroke="#FF8C42" stroke-width="2.5"/>
+<path d="M 352 426 L 360 435 L 368 426 Z" fill="#FF8C42"/>
+<rect x="80" y="436" width="560" height="62" rx="12" fill="#0A1628" stroke="#16263F" stroke-width="2"/>
+<text x="360.0" y="475" font-family="'DM Sans','Segoe UI',system-ui,sans-serif" font-size="19" font-weight="600" fill="#F5EFE1" text-anchor="middle">Reports that feed the live systems</text>
+</svg>
